@@ -27,7 +27,7 @@
         "php": "^8.2",
         "digital-marketing-framework/core": "^3.18",
         "drupal/core": "^10 || ^11",
-        "drush/drush": "^12.0 || ^13.0"
+        "drush/drush": "^15.0.0"
     },
     "require-dev": {
         "mediatis/drupal-coding-standards": "^1.0"
